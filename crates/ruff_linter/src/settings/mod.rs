@@ -976,6 +976,7 @@ mod tests {
         	airflow-dag-no-schedule-argument (AIR002),
         	airflow-variable-get-outside-task (AIR003),
         	airflow-task-branch-as-short-circuit (AIR004),
+        	airflow-date-in-asset-dag (AIR008),
         	airflow-xcom-pull-in-template-string (AIR201),
         	airflow-task-implicit-multiple-outputs (AIR202),
         	airflow3-dag-dynamic-value (AIR304),

@@ -1,4 +1,5 @@
 pub(crate) use dag_schedule_argument::*;
+pub(crate) use date_in_asset_dag::*;
 pub(crate) use function_signature_change_in_3::*;
 pub(crate) use moved_in_3_1::*;
 pub(crate) use moved_to_provider_in_3::*;
@@ -13,6 +14,7 @@ pub(crate) use variable_get_outside_task::*;
 pub(crate) use xcom_pull_in_template_string::*;
 
 mod dag_schedule_argument;
+mod date_in_asset_dag;
 mod function_signature_change_in_3;
 mod moved_in_3_1;
 mod moved_to_provider_in_3;

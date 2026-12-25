@@ -1089,6 +1089,9 @@ pub(crate) fn expression(expr: &Expr, checker: &Checker) {
             if checker.is_rule_enabled(Rule::AirflowVariableGetOutsideTask) {
                 airflow::rules::variable_get_outside_task(checker, expr);
             }
+            if checker.is_rule_enabled(Rule::AirflowDateInAssetDag) {
+                airflow::rules::date_in_asset_dag(checker, call);
+            }
             if checker.is_rule_enabled(Rule::AirflowXcomPullInTemplateString) {
                 airflow::rules::xcom_pull_in_template_string(checker, call);
             }

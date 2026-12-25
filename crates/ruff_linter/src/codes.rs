@@ -1293,6 +1293,7 @@ pub fn code_to_rule(linter: Linter, code: &str) -> Option<(RuleStatus, Rule)> {
         (Airflow, "002") => rules::airflow::rules::AirflowDagNoScheduleArgument,
         (Airflow, "003") => rules::airflow::rules::AirflowVariableGetOutsideTask,
         (Airflow, "004") => rules::airflow::rules::AirflowTaskBranchAsShortCircuit,
+        (Airflow, "008") => rules::airflow::rules::AirflowDateInAssetDag,
         (Airflow, "201") => rules::airflow::rules::AirflowXcomPullInTemplateString,
         (Airflow, "202") => rules::airflow::rules::AirflowTaskImplicitMultipleOutputs,
         (Airflow, "301") => rules::airflow::rules::Airflow3Removal,
