@@ -363,6 +363,9 @@ pub(crate) fn statement(stmt: &Stmt, checker: &mut Checker) {
             if checker.is_rule_enabled(Rule::AirflowTaskImplicitMultipleOutputs) {
                 airflow::rules::task_implicit_multiple_outputs(checker, function_def);
             }
+            if checker.is_rule_enabled(Rule::AirflowTaskInvalidMultipleOutputs) {
+                airflow::rules::task_invalid_multiple_outputs(checker, function_def);
+            }
             if checker.is_rule_enabled(Rule::Airflow3Removal) {
                 airflow::rules::airflow_3_removal_function_def(checker, function_def);
             }

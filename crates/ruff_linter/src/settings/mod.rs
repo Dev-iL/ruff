@@ -978,6 +978,7 @@ mod tests {
         	airflow-task-branch-as-short-circuit (AIR004),
         	airflow-xcom-pull-in-template-string (AIR201),
         	airflow-task-implicit-multiple-outputs (AIR202),
+        	airflow-task-invalid-multiple-outputs (AIR203),
         	airflow3-dag-dynamic-value (AIR304),
         	fast-api-redundant-response-model (FAST001),
         	fast-api-non-annotated-dependency (FAST002),
